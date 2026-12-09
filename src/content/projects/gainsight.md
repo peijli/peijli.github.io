@@ -5,6 +5,7 @@ venue: "Stanford University"
 date: 2026-07-01
 category: flagship
 summary: "An open-source framework that extracts cycle-accurate data lifetimes from accelerator workloads and turns them into optimal heterogeneous on-chip memory compositions."
+repoUrl: "https://github.com/peijli/gainsight"
 ---
 
 GainSight extracts cycle-accurate data lifetimes from accelerator workloads and correlates them against emerging memory device characteristics to generate optimal heterogeneous on-chip memory compositions.
@@ -34,5 +35,5 @@ Composing the on-chip hierarchy from denser, shorter-retention devices instead r
 The framework is described in [GainSight: A Unified Framework for Data Lifetime Profiling and Heterogeneous Memory Composition](/research/2025-08-05-gainsight/).
 
 The work was funded under a US Department of Defense microelectronics program and the paper carries a public-release distribution statement.
-<!-- The published paper points at a source repository in my former research group's namespace, which I no longer control, so the [arXiv abstract](https://arxiv.org/abs/2504.14866) is the canonical reference for this work. -->
+The source code is on GitHub at [github.com/peijli/gainsight](https://github.com/peijli/gainsight).
 
